@@ -1,0 +1,20 @@
+.form input,
+.form button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px 5%;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form button:hover {
+    transform: scale(1.1);
+}
+
+.form button {
+    transition: transform 500ms ease;
+    background-color: black;
+    color: white;
+    outline: none;
+    border: none;
+}

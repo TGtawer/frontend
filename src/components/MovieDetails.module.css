@@ -1,0 +1,10 @@
+.details {
+    display: flex;
+    margin: 50px 100px;
+}
+
+.description {
+    flex-direction: column;
+    margin-left: 50px;
+    line-height: 1.6;
+}
